@@ -1,0 +1,19 @@
+# macOS metadata
+.DS_Store
+._*
+
+# Private source data and generated workbooks
+数据源文件/
+生成文件/
+
+# Local runtime and bundled offline dependencies
+程序文件/.运行环境/
+程序文件/离线依赖/
+
+# Private production template with real station names
+程序文件/风电:光伏功率预测准确率统计（2026模版）.xlsx
+
+# Python caches
+__pycache__/
+*.py[cod]
+
